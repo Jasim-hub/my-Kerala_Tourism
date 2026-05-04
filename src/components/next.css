@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.ma{
+    background-image: url('bg1.jpeg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size:cover;
+
+    padding: 19%;
+    text-align: center;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.text1{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+    position: relative;
+    animation: text 3s 1;
+    color:blue;
+}
+
+@keyframes text{
+    0%{
+        color:black;
+        margin-bottom: -40px;
+    }
+    30%{
+        
+        letter-spacing: 25px;
+        margin-bottom:-40px ;
+    }
+    85%{
+        color:red;
+        letter-spacing: 8px;
+        margin-bottom: -40px;
+    }
+}
